@@ -1,7 +1,8 @@
+import urllib.parse
 import urllib.request
 import json
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import os
 
 def fetch_arxiv_papers():
@@ -49,27 +50,35 @@ def fetch_huggingface_models():
         print(f"Error fetching HuggingFace: {e}")
     return models
 
-from datetime import datetime, timedelta, timezone
-
 def fetch_trending_github_repos():
-    """Fetches top AI/LLM GitHub repositories pushed/created in the last 7 days."""
+    """Fetches top AI/LLM GitHub repositories pushed in the last 7 days."""
     since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%d")
-    url = f"https://api.github.com/search/repositories?q=topic:llm+OR+topic:ai-agents+pushed:>{since}&sort=stars&order=desc&per_page=5"
-    repos = []
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/vnd.github.v3+json'})
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode('utf-8'))
-            for r in data.get('items', []):
-                repos.append({
-                    'name': r.get('full_name', 'Unknown'),
-                    'stars': r.get('stargazers_count', 0),
-                    'desc': (r.get('description') or 'No description')[:120],
-                    'url': r.get('html_url', '')
-                })
-    except Exception as e:
-        print(f"Error fetching GitHub repos: {e}")
-    return repos
+    seen = {}
+    headers = {'User-Agent': 'Mozilla/5.0', 'Accept': 'application/vnd.github.v3+json'}
+    for topic in ("llm", "ai-agents"):
+        params = urllib.parse.urlencode({
+            "q": f"topic:{topic} pushed:>{since}",
+            "sort": "stars",
+            "order": "desc",
+            "per_page": 5,
+        })
+        url = f"https://api.github.com/search/repositories?{params}"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+                for r in data.get('items', []):
+                    full_name = r.get('full_name', 'Unknown')
+                    raw_desc = " ".join((r.get('description') or 'No description').split()).replace("|", "/")
+                    seen[full_name] = {
+                        'name': full_name,
+                        'stars': r.get('stargazers_count', 0),
+                        'desc': raw_desc[:120],
+                        'url': r.get('html_url', '')
+                    }
+        except Exception as e:
+            print(f"Error fetching GitHub repos ({topic}): {e}")
+    return sorted(seen.values(), key=lambda x: x['stars'], reverse=True)[:5]
 
 def push_notifications(today, papers, models, repos):
     """Optionally pushes daily digest summary to Discord Webhook or Telegram Bot if configured via env secrets."""
