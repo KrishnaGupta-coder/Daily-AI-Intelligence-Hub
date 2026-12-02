@@ -2,8 +2,11 @@ name: Daily AI Intelligence Auto-Updater
 
 on:
   schedule:
-    # Runs every day at 00:00 UTC
-    - cron: "0 0 * * *"
+    # Primary off-peak run: 02:17 UTC (07:47 AM IST) — avoids 00:00 UTC global congestion
+    - cron: "17 2 * * *"
+    # Backup catch-up runs on the same UTC/IST calendar day if an earlier cron is dropped
+    - cron: "41 8 * * *"
+    - cron: "23 14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +24,18 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Check if Today's Digest Already Exists
+        id: check_digest
+        run: |
+          today_file="reports/$(date -u +%Y-%m-%d).md"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "$today_file" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Run AI Intelligence Harvester
+        if: steps.check_digest.outputs.skip != 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -29,9 +43,11 @@ jobs:
         run: python updater.py
 
       - name: Commit and Push Daily Report
+        if: steps.check_digest.outputs.skip != 'true'
         run: |
           git config user.name "KrishnaGupta-coder"
           git config user.email "16krishnagupta06@gmail.com"
           git add reports/ README.md
           git diff --staged --quiet || git commit -m "feat(digest): update daily AI intelligence report for $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
           git push origin main
