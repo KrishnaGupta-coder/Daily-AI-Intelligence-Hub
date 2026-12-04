@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-50-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-51-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,12 +16,12 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-02`)
+### 📡 Latest Digest Summary (`2026-12-04`)
 
 #### Top arXiv Papers Detected Today:
-- **[MARS: Segment Anything via Correspondence Matching](http://arxiv.org/abs/2612.02457v1)** — `2026-12-01`
-- **[Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](http://arxiv.org/abs/2612.02456v1)** — `2026-12-01`
-- **[GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion](http://arxiv.org/abs/2612.02454v1)** — `2026-12-01`
+- **[Reading Orientation from Quantum Subspace Encodings](http://arxiv.org/abs/2612.05547v1)** — `2026-12-03`
+- **[Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses](http://arxiv.org/abs/2612.05546v1)** — `2026-12-03`
+- **[MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research](http://arxiv.org/abs/2612.05544v1)** — `2026-12-03`
 
 ---
 
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-04` | [View Full Intelligence Report](reports/2026-12-04.md) | Verified Automated Digest |
 | 📅 `2026-12-02` | [View Full Intelligence Report](reports/2026-12-02.md) | Verified Automated Digest |
 | 📅 `2026-12-01` | [View Full Intelligence Report](reports/2026-12-01.md) | Verified Automated Digest |
 | 📅 `2026-11-30` | [View Full Intelligence Report](reports/2026-11-30.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-11-26` | [View Full Intelligence Report](reports/2026-11-26.md) | Verified Automated Digest |
 | 📅 `2026-11-25` | [View Full Intelligence Report](reports/2026-11-25.md) | Verified Automated Digest |
 | 📅 `2026-11-24` | [View Full Intelligence Report](reports/2026-11-24.md) | Verified Automated Digest |
-| 📅 `2026-11-23` | [View Full Intelligence Report](reports/2026-11-23.md) | Verified Automated Digest |
 
 
 ---
