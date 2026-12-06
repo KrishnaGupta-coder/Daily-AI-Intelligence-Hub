@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-52-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-53-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,7 +16,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-05`)
+### 📡 Latest Digest Summary (`2026-12-06`)
 
 #### Top arXiv Papers Detected Today:
 - **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)** — `2026-12-03`
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-06` | [View Full Intelligence Report](reports/2026-12-06.md) | Verified Automated Digest |
 | 📅 `2026-12-05` | [View Full Intelligence Report](reports/2026-12-05.md) | Verified Automated Digest |
 | 📅 `2026-12-04` | [View Full Intelligence Report](reports/2026-12-04.md) | Verified Automated Digest |
 | 📅 `2026-12-02` | [View Full Intelligence Report](reports/2026-12-02.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-11-28` | [View Full Intelligence Report](reports/2026-11-28.md) | Verified Automated Digest |
 | 📅 `2026-11-27` | [View Full Intelligence Report](reports/2026-11-27.md) | Verified Automated Digest |
 | 📅 `2026-11-26` | [View Full Intelligence Report](reports/2026-11-26.md) | Verified Automated Digest |
-| 📅 `2026-11-25` | [View Full Intelligence Report](reports/2026-11-25.md) | Verified Automated Digest |
 
 
 ---
