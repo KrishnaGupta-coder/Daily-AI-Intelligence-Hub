@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-55-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-56-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,12 +16,9 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-08`)
+### 📡 Latest Digest Summary (`2026-12-09`)
 
 #### Top arXiv Papers Detected Today:
-- **[Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter](http://arxiv.org/abs/2612.09237v1)** — `2026-12-05`
-- **[Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus](http://arxiv.org/abs/2612.09235v1)** — `2026-12-05`
-- **[ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse](http://arxiv.org/abs/2612.09233v1)** — `2026-12-05`
 
 ---
 
@@ -29,6 +26,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-09` | [View Full Intelligence Report](reports/2026-12-09.md) | Verified Automated Digest |
 | 📅 `2026-12-08` | [View Full Intelligence Report](reports/2026-12-08.md) | Verified Automated Digest |
 | 📅 `2026-12-07` | [View Full Intelligence Report](reports/2026-12-07.md) | Verified Automated Digest |
 | 📅 `2026-12-06` | [View Full Intelligence Report](reports/2026-12-06.md) | Verified Automated Digest |
@@ -38,7 +36,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-01` | [View Full Intelligence Report](reports/2026-12-01.md) | Verified Automated Digest |
 | 📅 `2026-11-30` | [View Full Intelligence Report](reports/2026-11-30.md) | Verified Automated Digest |
 | 📅 `2026-11-29` | [View Full Intelligence Report](reports/2026-11-29.md) | Verified Automated Digest |
-| 📅 `2026-11-28` | [View Full Intelligence Report](reports/2026-11-28.md) | Verified Automated Digest |
 
 
 ---
