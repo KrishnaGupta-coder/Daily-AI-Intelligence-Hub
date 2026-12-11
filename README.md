@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-57-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-58-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,7 +16,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-10`)
+### 📡 Latest Digest Summary (`2026-12-11`)
 
 #### Top arXiv Papers Detected Today:
 - **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)** — `2026-12-09`
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-11` | [View Full Intelligence Report](reports/2026-12-11.md) | Verified Automated Digest |
 | 📅 `2026-12-10` | [View Full Intelligence Report](reports/2026-12-10.md) | Verified Automated Digest |
 | 📅 `2026-12-09` | [View Full Intelligence Report](reports/2026-12-09.md) | Verified Automated Digest |
 | 📅 `2026-12-08` | [View Full Intelligence Report](reports/2026-12-08.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-04` | [View Full Intelligence Report](reports/2026-12-04.md) | Verified Automated Digest |
 | 📅 `2026-12-02` | [View Full Intelligence Report](reports/2026-12-02.md) | Verified Automated Digest |
 | 📅 `2026-12-01` | [View Full Intelligence Report](reports/2026-12-01.md) | Verified Automated Digest |
-| 📅 `2026-11-30` | [View Full Intelligence Report](reports/2026-11-30.md) | Verified Automated Digest |
 
 
 ---
