@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-66-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-67-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,7 +16,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-19`)
+### 📡 Latest Digest Summary (`2026-12-20`)
 
 #### Top arXiv Papers Detected Today:
 - **[AMoMo: The Future as a Query for World Motion Models](http://arxiv.org/abs/2612.29449v1)** — `2026-12-17`
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-20` | [View Full Intelligence Report](reports/2026-12-20.md) | Verified Automated Digest |
 | 📅 `2026-12-19` | [View Full Intelligence Report](reports/2026-12-19.md) | Verified Automated Digest |
 | 📅 `2026-12-18` | [View Full Intelligence Report](reports/2026-12-18.md) | Verified Automated Digest |
 | 📅 `2026-12-17` | [View Full Intelligence Report](reports/2026-12-17.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-13` | [View Full Intelligence Report](reports/2026-12-13.md) | Verified Automated Digest |
 | 📅 `2026-12-12` | [View Full Intelligence Report](reports/2026-12-12.md) | Verified Automated Digest |
 | 📅 `2026-12-11` | [View Full Intelligence Report](reports/2026-12-11.md) | Verified Automated Digest |
-| 📅 `2026-12-10` | [View Full Intelligence Report](reports/2026-12-10.md) | Verified Automated Digest |
 
 
 ---
