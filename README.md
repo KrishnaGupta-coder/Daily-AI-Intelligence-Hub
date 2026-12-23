@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-69-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-70-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,12 +16,12 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-22`)
+### 📡 Latest Digest Summary (`2026-12-23`)
 
 #### Top arXiv Papers Detected Today:
-- **[Anticipating Domain Shifts via Geometry-Guided Functional Probing](http://arxiv.org/abs/2612.35338v1)** — `2026-12-21`
-- **[Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](http://arxiv.org/abs/2612.35337v1)** — `2026-12-21`
-- **[Language-Reasoning JEPA: A Latent World Model for Planning over Language](http://arxiv.org/abs/2612.35332v1)** — `2026-12-21`
+- **[EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](http://arxiv.org/abs/2612.37754v1)** — `2026-12-22`
+- **[ConvNets Beat Transformers in Parameter-Matched Looped Vision Models](http://arxiv.org/abs/2612.37755v1)** — `2026-12-22`
+- **[UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation](http://arxiv.org/abs/2612.37753v1)** — `2026-12-22`
 
 ---
 
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-23` | [View Full Intelligence Report](reports/2026-12-23.md) | Verified Automated Digest |
 | 📅 `2026-12-22` | [View Full Intelligence Report](reports/2026-12-22.md) | Verified Automated Digest |
 | 📅 `2026-12-21` | [View Full Intelligence Report](reports/2026-12-21.md) | Verified Automated Digest |
 | 📅 `2026-12-20` | [View Full Intelligence Report](reports/2026-12-20.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-16` | [View Full Intelligence Report](reports/2026-12-16.md) | Verified Automated Digest |
 | 📅 `2026-12-15` | [View Full Intelligence Report](reports/2026-12-15.md) | Verified Automated Digest |
 | 📅 `2026-12-14` | [View Full Intelligence Report](reports/2026-12-14.md) | Verified Automated Digest |
-| 📅 `2026-12-13` | [View Full Intelligence Report](reports/2026-12-13.md) | Verified Automated Digest |
 
 
 ---
