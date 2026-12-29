@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-75-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-76-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,12 +16,12 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-28`)
+### 📡 Latest Digest Summary (`2026-12-29`)
 
 #### Top arXiv Papers Detected Today:
-- **[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](http://arxiv.org/abs/2612.41457v1)** — `2026-12-24`
-- **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](http://arxiv.org/abs/2612.41456v1)** — `2026-12-24`
-- **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)** — `2026-12-24`
+- **[Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](http://arxiv.org/abs/2612.45392v1)** — `2026-12-28`
+- **[Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)** — `2026-12-28`
+- **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)** — `2026-12-28`
 
 ---
 
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2026-12-29` | [View Full Intelligence Report](reports/2026-12-29.md) | Verified Automated Digest |
 | 📅 `2026-12-28` | [View Full Intelligence Report](reports/2026-12-28.md) | Verified Automated Digest |
 | 📅 `2026-12-27` | [View Full Intelligence Report](reports/2026-12-27.md) | Verified Automated Digest |
 | 📅 `2026-12-26` | [View Full Intelligence Report](reports/2026-12-26.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-22` | [View Full Intelligence Report](reports/2026-12-22.md) | Verified Automated Digest |
 | 📅 `2026-12-21` | [View Full Intelligence Report](reports/2026-12-21.md) | Verified Automated Digest |
 | 📅 `2026-12-20` | [View Full Intelligence Report](reports/2026-12-20.md) | Verified Automated Digest |
-| 📅 `2026-12-19` | [View Full Intelligence Report](reports/2026-12-19.md) | Verified Automated Digest |
 
 
 ---
