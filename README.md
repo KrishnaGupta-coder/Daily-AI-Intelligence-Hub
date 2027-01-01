@@ -4,7 +4,7 @@
   <p><b>Autonomous Daily Engine Tracking Frontier AI Models, Research Papers & Computer Vision Benchmarks</b></p>
 
   <img src="https://img.shields.io/badge/Status-Automated_Daily-00C7B7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total_Digests-78-7928CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Digests-79-7928CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Maintained_By-Krishna_Gupta-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 </div>
@@ -16,12 +16,12 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 ---
 
-### 📡 Latest Digest Summary (`2026-12-31`)
+### 📡 Latest Digest Summary (`2027-01-01`)
 
 #### Top arXiv Papers Detected Today:
-- **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)** — `2026-12-30`
-- **[In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)** — `2026-12-30`
-- **[Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)** — `2026-12-30`
+- **[FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins](http://arxiv.org/abs/2612.51199v1)** — `2026-12-31`
+- **[WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](http://arxiv.org/abs/2612.51197v1)** — `2026-12-31`
+- **[Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)** — `2026-12-31`
 
 ---
 
@@ -29,6 +29,7 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 
 | Date | Report Link | Validation |
 | :--- | :--- | :--- |
+| 📅 `2027-01-01` | [View Full Intelligence Report](reports/2027-01-01.md) | Verified Automated Digest |
 | 📅 `2026-12-31` | [View Full Intelligence Report](reports/2026-12-31.md) | Verified Automated Digest |
 | 📅 `2026-12-30` | [View Full Intelligence Report](reports/2026-12-30.md) | Verified Automated Digest |
 | 📅 `2026-12-29` | [View Full Intelligence Report](reports/2026-12-29.md) | Verified Automated Digest |
@@ -38,7 +39,6 @@ This repository operates as an **autonomous intelligence agent** maintained by [
 | 📅 `2026-12-25` | [View Full Intelligence Report](reports/2026-12-25.md) | Verified Automated Digest |
 | 📅 `2026-12-24` | [View Full Intelligence Report](reports/2026-12-24.md) | Verified Automated Digest |
 | 📅 `2026-12-23` | [View Full Intelligence Report](reports/2026-12-23.md) | Verified Automated Digest |
-| 📅 `2026-12-22` | [View Full Intelligence Report](reports/2026-12-22.md) | Verified Automated Digest |
 
 
 ---
